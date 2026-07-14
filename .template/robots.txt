@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Let Google and Bing crawl images too — image search sends real traffic
+# to construction contractors.
+User-agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://{{DOMAIN}}/sitemap.xml
